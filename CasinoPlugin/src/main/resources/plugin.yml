@@ -1,0 +1,13 @@
+name: CasinoPlugin
+version: '1.0.0'
+main: me.casino.CasinoPlugin
+api-version: '26.3'
+commands:
+  casino:
+    description: Casino
+    usage: "/casino <menu|maquina|estatua|tradeos|crafteos|moneda|quitar|recargar>"
+permissions:
+  casino.admin:
+    default: op
+  casino.jugar:
+    default: true

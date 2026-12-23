@@ -1,0 +1,7 @@
+# Cuantas monedas cuesta cada tirada (tambien se cambia desde /casino menu)
+costo: 1
+
+# Para que el resource pack se descargue solo al entrar, pon el enlace directo al zip.
+resourcepack:
+  url: ""
+  sha1: ""
